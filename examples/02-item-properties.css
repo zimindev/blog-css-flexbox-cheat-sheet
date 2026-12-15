@@ -1,0 +1,7 @@
+.item {
+  flex-grow: 0;      /* share of the free space */
+  flex-shrink: 1;    /* may it shrink */
+  flex-basis: auto;  /* starting size */
+  align-self: auto;  /* own alignment across */
+  order: 0;          /* visual order */
+}

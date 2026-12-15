@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flexbox Cheat Sheet: All Properties with Examples | Demo</title>
+  <link rel="canonical" href="https://blog.zimin.dev/flexbox-cheat-sheet-all-properties-with-examples/">
+  <style>
+    /* demo page background and font */
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; font: 1rem/1.5 system-ui, sans-serif; color: #e6edf3; background: #0d1117; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-box center">
+    <div class="block">Centre</div>
+  </div>
+
+  <div class="demo-box bar">
+    <span class="block">Logo</span>
+    <span class="block">Menu</span>
+    <span class="block push">Log in</span>
+  </div>
+
+  <form class="demo-box search">
+    <input type="search" placeholder="Search" aria-label="Search">
+    <button type="button">Find</button>
+  </form>
+</body>
+</html>

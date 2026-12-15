@@ -1,0 +1,6 @@
+.search { display: flex; gap: 12px; }
+
+.search input {
+  flex: 1;
+  min-width: 0; /* lets the field shrink on a phone */
+}

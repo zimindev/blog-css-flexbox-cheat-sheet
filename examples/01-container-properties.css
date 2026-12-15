@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+
+  flex-direction: row;          /* row-reverse | column | column-reverse */
+  flex-wrap: nowrap;            /* wrap | wrap-reverse */
+
+  justify-content: flex-start;  /* along the main axis:
+                                   center | flex-end | space-between |
+                                   space-around | space-evenly */
+
+  align-items: stretch;         /* across: flex-start | center |
+                                   flex-end | baseline */
+
+  align-content: normal;        /* rows, when there are several */
+  gap: 16px;                    /* space between items */
+}
